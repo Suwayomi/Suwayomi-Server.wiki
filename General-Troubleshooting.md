@@ -3,10 +3,10 @@ If the app breaks, make sure that it's not running(right click on tray icon and 
 
 
 ## The Data Directory
-On Mac OS X : `/Users/<Account>/Library/Application Support/Tachidesk`
+On Windows 7 and later : `C:\Users\<Account>\AppData\Local\Tachidesk`
 
 On Windows XP : `C:\Documents and Settings\<Account>\Application Data\Local Settings\Tachidesk`
 
-On Windows 7 and later : `C:\Users\<Account>\AppData\Local\Tachidesk`
+On Mac OS X : `/Users/<Account>/Library/Application Support/Tachidesk`
 
 On Unix/Linux : `/home/<account>/.local/share/Tachidesk`
