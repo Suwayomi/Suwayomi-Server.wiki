@@ -1,6 +1,6 @@
 ## General Troubleshooting
 - make sure that it's not running(right click on tray icon and quit or kill it through the way your Operating System provides)
-- delete [the data directory](#the-data-directory) **(This will delete all your data including your library!)** 
+- delete [the data directory](#the-data-directory) **(This will delete all app data including your library!)** 
 - re-run the app
 - if the problem persists or you failed to fix it, open an issue or Join Tachidesk's [discord server](https://discord.gg/DDZdqZWaHA) to hang out with the community and to receive support and help.
 
