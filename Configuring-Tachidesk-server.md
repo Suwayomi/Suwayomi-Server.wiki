@@ -1,6 +1,7 @@
-# THIS PAGE IS UNDER ONSTRUCTION!
+# THIS PAGE IS UNDER CONSTRUCTION!
 
+<!--
 # Configuration File
 
-
 # JVM parameters
+-->
