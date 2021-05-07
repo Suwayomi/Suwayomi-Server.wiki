@@ -1,5 +1,8 @@
 ## General Troubleshooting
-If the app breaks, make sure that it's not running(right click on tray icon and quit or kill it through the way your Operating System provides), delete [the data directory](#the-data-directory) and re-run the app (**This procedure will delete all your data including your library!**) and if the problem persists open an issue or join Tachidesk's [discord server](https://discord.gg/DDZdqZWaHA) to hang out with the community and to receive support and help.
+- make sure that it's not running(right click on tray icon and quit or kill it through the way your Operating System provides)
+- delete [the data directory](#the-data-directory) **(This will delete all your data including your library!)** 
+- re-run the app
+- if the problem persists or you failed to fix it, open an issue or Join Tachidesk's [discord server](https://discord.gg/DDZdqZWaHA) to hang out with the community and to receive support and help.
 
 ## The Data Directory
 On Windows 7 and later : `C:\Users\<Account>\AppData\Local\Tachidesk`
