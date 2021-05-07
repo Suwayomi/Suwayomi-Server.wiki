@@ -1,5 +1,5 @@
 ## General Troubleshooting
-If the app breaks, make sure that it's not running(right click on tray icon and quit or kill it through the way your Operating System provides), delete [the data directory](#the-data-directory) and re-run the app (**This procedure will delete all your data!**) and if the problem persists open an issue or ask for help on discord. 
+If the app breaks, make sure that it's not running(right click on tray icon and quit or kill it through the way your Operating System provides), delete [the data directory](#the-data-directory) and re-run the app (**This procedure will delete all your data including your library!**) and if the problem persists open an issue or ask for help on discord. 
 
 
 ## The Data Directory
