@@ -1,4 +1,4 @@
-# Local manga
+# Local Source
 
 Follow the steps below to create local manga.
 
