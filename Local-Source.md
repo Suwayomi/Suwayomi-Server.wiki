@@ -1,5 +1,3 @@
-# Local Source
-
 Follow the steps below to create local manga.
 
 1. Place correctly structured manga inside the `manga-local` directory located in [Tachidesk's data directory](https://github.com/Suwayomi/Tachidesk-Server/wiki/The-Data-Directory).
