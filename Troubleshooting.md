@@ -9,8 +9,11 @@ This guide will try to fix Tachidesk by reseting it to a clean install state.
 Note: Replace `<Account>` with the currently logged in account/user name on your pc.
 
 On Mac OS X : `/Users/<Account>/Library/Application Support/Tachidesk`
+
 On Windows XP : `C:\Documents and Settings\<Account>\Application Data\Local Settings\Tachidesk`
+
 On Windows 7 and later : `C:\Users\<Account>\AppData\Local\Tachidesk`
+
 On Unix/Linux : `/home/<account>/.local/share/Tachidesk`
 
 - In the case that you have to periodically perform this fix or the problem persists or the method failed to fix it, open an issue or Join Tachidesk's [discord server](https://discord.gg/DDZdqZWaHA) to hang out with the community and to receive support and help.
