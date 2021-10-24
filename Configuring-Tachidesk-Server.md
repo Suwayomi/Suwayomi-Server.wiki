@@ -1,4 +1,4 @@
-Tachidesk-Server configuration file is named `server.conf` and is located inside (the data directory)[https://github.com/Suwayomi/Tachidesk-Server/wiki/The-Data-Directory].
+Tachidesk-Server configuration file is named `server.conf` and is located inside [the data directory](https://github.com/Suwayomi/Tachidesk-Server/wiki/The-Data-Directory).
 
 **Note:** new keys might be added in the future, Tachidesk-Server doesn't update your conf file so it might be missing some keys.
 
