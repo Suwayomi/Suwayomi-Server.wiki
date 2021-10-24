@@ -20,6 +20,8 @@ server.socksProxyEnabled = false
 server.socksProxyHost = ""
 server.socksProxyPort = ""
 ```
+This section directs Tachidesk-Server to connect to the network through a proxy server. 
+
 An example configuration can be:
 ```
 server.socksProxyEnabled = true
