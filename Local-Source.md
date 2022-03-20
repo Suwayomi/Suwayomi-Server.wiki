@@ -52,13 +52,19 @@ Tachidesk requires a specific folder structure for local manga to be correctly p
 						<li>
 							<span class="ft-icon ft-folder">ch001/</span>
 							<ul>
-								<span class="ft-icon ft-image">images</span>
+								<li><span class="ft-icon ft-image">01 - cover.jpg</span></li>
+								<li><span class="ft-icon ft-image">02 - first page.jpeg</span></li>
+								<li><span class="ft-icon ft-image">03 - second.jpg</span></li>
+								<li><span class="ft-icon ft-image">...</span></li>
 							</ul>
 						</li>
 						<li>
 							<span class="ft-icon ft-folder">ch002/</span>
 							<ul>
-								<span class="ft-icon ft-image">images</span>
+								<li><span class="ft-icon ft-image">001.jpg</span></li>
+								<li><span class="ft-icon ft-image">002.jpg</span></li>
+								<li><span class="ft-icon ft-image">003.jpg</span></li>
+								<li><span class="ft-icon ft-image">...</span></li>
 							</ul>
 						</li>
 					</ul>
