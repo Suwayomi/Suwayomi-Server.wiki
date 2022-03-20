@@ -26,13 +26,13 @@ Tachidesk requires a specific folder structure for local manga to be correctly p
 					<span class="ft-icon ft-folder">Manga title/</span>
 					<ul>
 						<li>
-							<span class="ft-icon ft-folder">ch1</span>
+							<span class="ft-icon ft-folder">chapter 01 - Prologue</span>
 							<ul>
 								<span class="ft-icon ft-image">images</span>
 							</ul>
 						</li>
 						<li>
-							<span class="ft-icon ft-folder">ch2</span>
+							<span class="ft-icon ft-folder">chapter 02 - A hero's journey</span>
 							<ul>
 								<span class="ft-icon ft-image">images</span>
 							</ul>
@@ -44,13 +44,13 @@ Tachidesk requires a specific folder structure for local manga to be correctly p
 					<span class="ft-icon ft-folder">Other Manga title/</span>
 					<ul>
 						<li>
-							<span class="ft-icon ft-folder">ch1</span>
+							<span class="ft-icon ft-folder">ch001</span>
 							<ul>
 								<span class="ft-icon ft-image">images</span>
 							</ul>
 						</li>
 						<li>
-							<span class="ft-icon ft-folder">ch2</span>
+							<span class="ft-icon ft-folder">ch002</span>
 							<ul>
 								<span class="ft-icon ft-image">images</span>
 							</ul>
@@ -62,6 +62,8 @@ Tachidesk requires a specific folder structure for local manga to be correctly p
 		</li>
 	</ul>
 </div>
+
+**Note:** Chapters should be ordered alphanumerically, using zero padded name prefixes is usually the best option.
 
 The path to the folder with images must contain both the manga title and the chapter name (as seen above).
 
