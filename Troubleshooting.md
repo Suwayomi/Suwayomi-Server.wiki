@@ -1,10 +1,10 @@
 ## General Troubleshooting
-This guide will try to fix Tachidesk by reseting it to a clean install state.
+This guide will try to fix Suwayomi by reseting it to a clean install state.
 
-- Make sure you have a recent backup of your library or create one in the app (if possible) because we **are going to wipe all Tachidesk data**.
-- Make sure Tachidesk is not running (right click on tray icon and quit or kill it through the way your Operating System provides)
-- Clear all browsing data on your browser if you use Tachidesk from a browser.
-- Delete the Tachidesk data directory located below and re-run the app.
+- Make sure you have a recent backup of your library or create one in the app (if possible) because we **are going to wipe all Suwayomi data**.
+- Make sure Suwayomi is not running (right click on tray icon and quit or kill it through the way your Operating System provides)
+- Clear all browsing data on your browser if you use Suwayomi from a browser.
+- Delete the Suwayomi data directory located below and re-run the app.
 
 Note: Replace `<Account>` with the currently logged in account/user name on your pc.
 

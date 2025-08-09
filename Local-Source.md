@@ -1,20 +1,20 @@
 Follow the steps below to create local manga.
 
-1. Place correctly structured manga inside the `local` directory located in [Tachidesk's data directory](https://github.com/Suwayomi/Tachidesk-Server/wiki/The-Data-Directory).
+1. Place correctly structured manga inside the `local` directory located in [Suwayomi's data directory](https://github.com/Suwayomi/Suwayomi-Server/wiki/The-Data-Directory).
 1. You can then access the manga in the **Local source** source.
 
 If you add more chapters then you'll have to manually refresh the chapter list.
 
 Supported chapter formats are folder with pictures inside (such as `.jpg`, `.png`, etc), `ZIP`/`CBZ`, `RAR`/`CBR` and `EPUB`. But expect better performance with directories and `ZIP`/`CBZ`.
 
-**Note:** While Tachidesk does support chapters compressed as **RAR** or **CBR**, note that **RAR** or **CBR** files using the **RAR5** format are not supported yet.
+**Note:** While Suwayomi does support chapters compressed as **RAR** or **CBR**, note that **RAR** or **CBR** files using the **RAR5** format are not supported yet.
 
 **Note:** If **CBR** or **RAR** files do not work, you may need to extract and re-compress them into one of the supported formats.
 
 
 ## Folder Structure
 
-Tachidesk requires a specific folder structure for local manga to be correctly processed. Local manga will be read from the `local` folder. Each manga must have a `Manga` folder and a `Chapter` folder. Images will then go into the chapter folder. See below for more information on archive files. You can refer to the following example:
+Suwayomi requires a specific folder structure for local manga to be correctly processed. Local manga will be read from the `local` folder. Each manga must have a `Manga` folder and a `Chapter` folder. Images will then go into the chapter folder. See below for more information on archive files. You can refer to the following example:
 
 
 <div class="side-by-side">
