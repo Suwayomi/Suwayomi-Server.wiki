@@ -1,7 +1,7 @@
 ## Default data directory
 The default data directory is located below depending on your operating system:
 
-Replace `<Account>` with your account/user name.
+Replace `<Account>` with your account/username.
 
 On Windows 7 and later : `C:\Users\<Account>\AppData\Local\Tachidesk`
 

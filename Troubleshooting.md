@@ -6,7 +6,7 @@ This guide will try to fix Suwayomi by reseting it to a clean install state.
 - Clear all browsing data on your browser if you use Suwayomi from a browser.
 - Delete the Suwayomi data directory located below and re-run the app.
 
-Note: Replace `<Account>` with the currently logged in account/user name on your pc.
+Note: Replace `<Account>` with the currently logged in account/username on your pc.
 
 On Mac OS X : `/Users/<Account>/Library/Application Support/Tachidesk`
 
