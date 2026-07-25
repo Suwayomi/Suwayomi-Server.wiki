@@ -1,6 +1,3 @@
-> [!WARNING]
-> This document describes the settings available in the preview version. Please head to [v2.2.2100](https://github.com/Suwayomi/Suwayomi-Server/blob/v2.2.2100/docs/Configuring-Suwayomi%E2%80%90Server.md) for the current stable version
-
 Suwayomi-Server configuration file is named `server.conf` and is located inside [the data directory](https://github.com/Suwayomi/Suwayomi-Server/wiki/The-Data-Directory).
 
 The configuration file is written in HOCON. Google is your friend if you want to know more. 
